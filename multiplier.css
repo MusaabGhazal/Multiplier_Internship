@@ -1,0 +1,40 @@
+body{
+    background-color: cadetblue;
+}
+.mg--card{
+    background-color: aliceblue;
+    width: 40vw;
+    border-radius: 10px;
+    padding: 4vw;
+    margin-left: 50%;
+    margin-top: 30vh;
+    transform: translateX(-50%);
+}
+
+.mg--title{
+    text-align: center;
+}
+
+.mg--input{
+    margin-left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    height: 1.5rem;
+    border-radius: 10px;
+    padding: 4px;
+    font-size: 1.2rem;
+}
+
+.mg--button{
+    margin-left: 50%;
+    margin-top: 2rem;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 2.5rem;
+    border-radius: 8px;
+    border: none;
+    padding: 4px;
+    font-size: 1.2rem;
+    background-color: cadetblue;
+    color: aliceblue;
+}
